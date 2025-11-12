@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLANKI KISHANKUMAR DHULABHAI - Resume</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 850px;
+      background: #fff;
+      margin: 40px auto;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    header {
+      text-align: center;
+      border-bottom: 3px solid #007bff;
+      padding-bottom: 15px;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      color: #007bff;
+    }
+    header h2 {
+      margin: 5px 0 15px;
+      font-weight: 500;
+      color: #444;
+    }
+    .contact {
+      font-size: 15px;
+      color: #555;
+    }
+    .contact a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 25px;
+    }
+    h3 {
+      color: #007bff;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SOLANKI KISHANKUMAR DHULABHAI</h1>
+      <h2>ITI - FITTER</h2>
+      <div class="contact">
+        📍 HALOL &nbsp;|&nbsp; 📧 <a href="mailto:kishansolanki2146@gmail.com">kishansolanki2146@gmail.com</a> &nbsp;|&nbsp; 📞 7984850248
+      </div>
+    </header>
+
+    <section>
+      <h3>Professional Summary</h3>
+      <p>Motivated and technically skilled ITI Fitter with hands-on experience in machine maintenance, repair, and assembly. Committed to ensuring smooth plant operations through preventive maintenance, safety practices, and teamwork. Seeking to grow and contribute to the maintenance and production goals of an established organization.</p>
+    </section>
+
+    <section>
+      <h3>Work Experience</h3>
+      <h4>Fitter - Maintenance Department</h4>
+      <p><strong>Company:</strong> Polycab | <strong>Duration:</strong> 2024 – 2025</p>
+      <ul>
+        <li>Performed maintenance and repair on various mechanical machines and systems.</li>
+        <li>Assisted in the installation and alignment of industrial machinery.</li>
+        <li>Conducted regular inspections to prevent downtime and ensure safety compliance.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Education</h3>
+      <ul>
+        <li><strong>10th Grade</strong> - Completed in 2017</li>
+        <li><strong>ITI – Fitter Trade</strong> - Completed in 2022</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Skills</h3>
+      <ul>
+        <li>Machine Maintenance & Repair</li>
+        <li>Mechanical Assembly</li>
+        <li>Preventive Maintenance</li>
+        <li>Safety Procedures</li>
+        <li>Team Collaboration</li>
+        <li>Basic Tools & Equipment Handling</li>
+      </ul>
+    </section>
+
+  </div>
+</body>
+</html>
